@@ -12,6 +12,17 @@
 
 - `images/` は元の画像の解像度のままです。台・色見本・定規の写った撮影は作品の部分を切り抜き、meta.json の rect に元の画像のどこかを書いています。`thumbs/` は幅 500px のサムネイルです。
 
+## 法帖・書跡の面 (books/)
+
+所蔵館の公開した画像 (PDF・写真) の面から、作品の部分を切り抜いて向きを立てたものです。meta.json の rect は元の面 (原寸) のどこを切り抜いたか、rotate は切り抜いたあとに回した向き (時計回りの度数) です。
+
+| フォルダ | 本 | 面数 | 出典・権利 |
+|---|---|---|---|
+| [books/cm-w039/](books/cm-w039/) | 初拓顏勤禮碑 上 | 66 | [初拓顏勤禮碑 上 (Wikimedia Commons の PDF「SSID-12999612 初拓顏勤禮碑 上」から、パブリックドメイン)](https://commons.wikimedia.org/wiki/File:SSID-12999612_%E5%88%9D%E6%8B%93%E9%A1%8F%E5%8B%A4%E7%A6%AE%E7%A2%91_%E4%B8%8A.pdf) |
+| [books/cm-w039-2/](books/cm-w039-2/) | 初拓顏勤禮碑 下 | 64 | [初拓顏勤禮碑 下 (Wikimedia Commons の PDF「SSID-12999613 初拓顏勤禮碑 下」から、パブリックドメイン)](https://commons.wikimedia.org/wiki/File:SSID-12999613_%E5%88%9D%E6%8B%93%E9%A1%8F%E5%8B%A4%E7%A6%AE%E7%A2%91_%E4%B8%8B.pdf) |
+
+- `books/<名前>/images/` は元の面の原寸から切り抜いたもの (縮めていません)、`thumbs/` は幅 500px のサムネイルです。
+
 ## 書誌 (catalog.json)
 
 作品の題・読み・別名 (aliases: 表記ゆれや通称。墨海の作品検索はこれでも探せます)・書家と書家の読み・書体・時代・国と、伝本や拓本の公開されているページへのリンク (witnesses) です。墨海の作品ページは、ここから書誌情報を出しています。誤りがあれば issue か pull request で知らせてください。
